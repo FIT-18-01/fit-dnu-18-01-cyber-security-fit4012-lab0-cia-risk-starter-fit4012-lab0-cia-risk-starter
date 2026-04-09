@@ -29,5 +29,4 @@
 - Mitigation:Triển khai hệ thống xác thực 2 lớp, phân quyền chặt chẽ, ghi log mọi thao tác thay đổi dữ liệu 
 
 ### 4. Kết luận ngắn
-(4-6 dòng: em học được gì từ bài lab này, phần nào khó nhất, điều gì cần chú ý khi phân tích một sự cố an toàn thông tin.)
 Em học được từ bài lab0 này cách sử dụng Github để làm việc một cách có logic và chặt chẽ, em cũng học được về cách sử dụng CIA với Threat-Vulnerability-Mitigation để phân tích một hệ thống bảo mật một cách cơ bản và học được cách nhận diện tài sản cần bảo vệ trong 1 hệ thống thông tin, đối với em phần khó nhất là phần cân nhắc ưu tiên nên xử lý sự cố nào trước trong hệ thống. Theo em điều ta cần chú ý khi phần tích 1 sự cố an toàn thông tin là không chỉ nên nhìn bề nổi mà còn phải tìm vào gốc các lỗ hỏng để tránh có thể tái diễn sự cố trong tương lai.
