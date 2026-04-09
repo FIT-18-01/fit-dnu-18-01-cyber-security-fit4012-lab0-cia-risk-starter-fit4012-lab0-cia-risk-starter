@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/x2BSeMc-)
 # FIT4012 - Lab 01
 ## CIA & Risk: Hệ thống lưu điểm
 
@@ -56,7 +57,7 @@ Viết **5-7 dòng** trả lời câu hỏi:
 ### Phần 5. Bonus (khuyến khích)
 Viết flag theo định dạng:
 
-`FIT4012{A-?-B-?-C-?}`
+`FIT4012{A-A-B-I-C-C}`
 
 trong đó `?` là một trong ba ký hiệu `C/I/A`.
 
