@@ -28,14 +28,17 @@ Ghép từng sự cố với CIA.
 ---
 
 ## 3. Phân tích sự cố B
-- Threat:
-- Vulnerability:
-- Mitigation:
+- Threat:Ai đó truy cập trái phép vào hệ thống và sửa đổi điểm
+- Vulnerability:Mật khẩu yếu hoặc không có hệ thống xác thực 2 lớp
+- Mitigation:Triển khai hệ thống xác thực 2 lớp, phân quyền chặt chẽ, ghi log mọi thao tác thay đổi dữ liệu
 
 ---
 
 ## 4. Reflection
-Viết 5-7 dòng.
+Nếu là quản trị viên hệ thống em sẽ ưu tiên xử lí vấn đề của sự cố B(Integrity) trước.
+Vì việc dữ liệu điểm số bị đổi không còn chính xác sẽ làm toàn bộ uy tín của 
+hệ thống và nhà trường bị hủy hoại, gây ra hậu quả pháp lý nghiêm trọng hơn so 
+với vấn đề hệ thống bị trễ hay thông tin điểm bị rò rỉ ra ngoài. Sau đó mới đến vấn đề thông tin điểm bị rò lộ ra ngoài và cuối cùng mới đến vấn đề hệ thống bị trễ
 
 
 
