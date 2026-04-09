@@ -57,7 +57,7 @@ Viết **5-7 dòng** trả lời câu hỏi:
 ### Phần 5. Bonus (khuyến khích)
 Viết flag theo định dạng:
 
-`FIT4012{A-?-B-?-C-?}`
+`FIT4012{A-A-B-I-C-C}`
 
 trong đó `?` là một trong ba ký hiệu `C/I/A`.
 

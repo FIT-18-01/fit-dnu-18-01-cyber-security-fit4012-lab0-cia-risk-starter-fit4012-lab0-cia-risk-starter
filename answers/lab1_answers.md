@@ -45,7 +45,7 @@ với vấn đề hệ thống bị trễ hay thông tin điểm bị rò rỉ r
 ---
 
 ## 5. Bonus Flag
-`FIT4012{A-?-B-?-C-?}`
+`FIT4012{A-A-B-I-C-C}`
 
 Flag của em:
 
