@@ -1,19 +1,19 @@
 # Lab 01 Answers
 ## CIA & Risk: Hệ thống lưu điểm
 
-**Họ và tên:** ........................................
+**Họ và tên:** Bùi Đình Mạnh
 
-**MSSV:** .............................................
+**MSSV:** 1871020379
 
-**Lớp/Nhóm:** .........................................
+**Lớp/Nhóm:** CNTT18-01
 
 ---
 
 ## 1. Assets
 Liệt kê ít nhất 2 assets cần bảo vệ.
 
-- Asset 1:
-- Asset 2:
+- Asset 1:Cơ sở dữ liệu
+- Asset 2:Tài khoản giảng viên
 - Asset 3 (nếu có):
 
 ---
@@ -21,9 +21,9 @@ Liệt kê ít nhất 2 assets cần bảo vệ.
 ## 2. Mapping CIA
 Ghép từng sự cố với CIA.
 
-- Sự cố A ->
-- Sự cố B ->
-- Sự cố C ->
+- Sự cố A ->Ghép với Availability-tính sẵn sàng vì hệ thống không hoạt động khi người dùng cần
+- Sự cố B ->Ghép với Integrity-tính toàn vẹn vì dữ liệu đã bị sửa đổi không chính xác
+- Sự cố C ->Ghép với Confidentiality-tính bảo mật vì dữ liệu điểm đã bị lộ cho người không có quyền xem
 
 ---
 
